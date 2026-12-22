@@ -1,53 +1,40 @@
-# Sarthak Jagota
+<img src="./assets/header.svg" width="100%" alt="Sarthak Jagota — Backend systems and databases">
 
-**Computer Engineering, B.E. 2028** · Thapar Institute of Engineering and Technology
+I’m a **Computer Engineering** student at Thapar Institute of Engineering and Technology (B.E. 2028). I build databases and web services, then put them under load to see where requests slow down and why.
 
-I'm an engineering undergraduate who likes understanding how things work underneath — how a query planner decides on an index, why one algorithm beats another at scale, what actually happens between a request and a response. I build things to find out, and I write them down so the next person doesn't have to start from zero.
+[LinkedIn](https://www.linkedin.com/in/sarthak-jagota/) · [Email](mailto:sarthakjagota34@gmail.com) · [All repositories](https://github.com/SarthakJagota?tab=repositories)
 
-Most of my time goes into fundamentals: data structures, systems, databases, and the mathematics that keeps showing up everywhere. I'd rather know one layer deeply than five superficially.
+## Selected projects
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarthak-jagota/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:sarthakjagota34@gmail.com)
+### [FerrumDB](https://github.com/SarthakJagota/ferrum-db) · In-memory database
 
----
+`Rust` `TCP` `RESP2`
 
-## What I Work On
+I built a key-value store that supports 21 Redis commands. To see how concurrency affects performance, I compared a shared mutex with a dedicated database thread.
 
-- **Problem solving** — data structures and algorithms in C++, with attention to why a solution is correct, not just that it passes
-- **Systems and databases** — relational design, query behaviour, and the layers between application code and disk
-- **Applications** — building complete things end to end, from data layer to interface
-- **Reproducible work** — versioned, documented, and runnable by someone who isn't me
+In my 64-client `GET` benchmark, the mutex handled **145k reads/s** versus **100k** for the dedicated thread. The dedicated thread cut p99.9 latency from **121 ms to 1.7 ms**. I kept the mutex as the default for its higher throughput.
 
----
+[Compare the engines](https://github.com/SarthakJagota/ferrum-db/blob/main/docs/execution-engines.md) · [Benchmark results](https://github.com/SarthakJagota/ferrum-db/blob/main/benchmarks/results/engine_comparison/report.md) · [Redis client tests](https://github.com/SarthakJagota/ferrum-db/blob/main/tests/redis_interop.py)
 
-## Tools
+### [API Gateway](https://github.com/SarthakJagota/API-Gateway-Project) · Distributed rate limiting
 
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,r,mysql,html,css,js&theme=light" />
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=git,linux,vscode,github&theme=light" />
-</p>
+`Java` `Spring Boot` `Redis` `PostgreSQL`
 
-**Data** — NumPy · pandas · Matplotlib · Jupyter
+My team built a reverse proxy that lets developers set per-client limits without changing their APIs. In our [concurrency test](https://github.com/SarthakJagota/API-Gateway-Project/blob/main/src/test/java/com/gateway/api_gateway/RateLimitConcurrencyTest.java), two rate limiters shared a quota of 20. Both the token bucket and sliding window algorithms admitted **exactly 20 of 400 requests**.
 
-I treat this list as evidence of what I've used, not a claim of mastery in each.
+### [Microservice RCA Bench](https://github.com/SarthakJagota/Microservice-RCA-Bench) · Incident diagnosis
 
----
+`Python` `RCAEval` `Llama 3.2`
 
-## How I Work
+I tested whether an LLM could improve root cause diagnosis. The baseline and the LLM-assisted system each identified the correct service in **3 of 12** held-out incidents. Median diagnosis time rose from 0.10 s to 6.69 s. [Compare the results](https://github.com/SarthakJagota/Microservice-RCA-Bench/blob/main/results/re2-ob-m7-comparison.json)
 
-I care about clarity over cleverness. Code that a teammate can read six months later is worth more than code that saves three lines. I document as I go, I'd rather ask an obvious question than build the wrong thing quietly, and I try to leave every repository in a state where the README alone is enough to get started.
+## Open source
+
+- **[Brian2tools #56](https://github.com/brian-team/brian2tools/pull/56)** · Replaced invisible plotting points with bounds calculated from neuron geometry. **Merged**
+- **[Neurobagel #748](https://github.com/neurobagel/query-tool/pull/748)** · Simplified TSV export and removed a TypeScript error suppression. **Merged**
+- **[Apache OpenDAL #9912](https://github.com/apache/opendal/pull/9912)** · Proposed a way for C and Go callers to read just the first few bytes of an object.
+- **[DeepLense #780](https://github.com/ML4SCI/DeepLense-AI-Scientist/pull/780)** · Proposed a case-sensitive check for dataset filenames on Windows.
 
 ---
 
-## Open To
-
-Collaboration on open-source projects, research-oriented work, and anything where I'd be the least experienced person in the room. If you're building something and could use an extra pair of hands, my inbox is open.
-
----
-
-<a href="https://github.com/SarthakJagota">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=SarthakJagota&show_icons=true&hide_border=true&include_all_commits=true&hide=issues" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SarthakJagota&layout=compact&hide_border=true&langs_count=6" />
-</a>
+I’m open to collaborating on **databases, backend infrastructure, and developer tools**. [Get in touch](mailto:sarthakjagota34@gmail.com).

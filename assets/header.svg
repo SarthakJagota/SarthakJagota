@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="name description">
+  <title id="name">Sarthak Jagota — Backend systems and databases</title>
+  <desc id="description">An isometric diagram of three server layers connected by data paths.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".3">
+      <stop stop-color="#080f20"/><stop offset="1" stop-color="#101e37"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#11758a" stop-opacity=".65"/><stop offset="1" stop-color="#11758a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade">
+      <stop stop-color="#080f20"/><stop offset=".45" stop-color="#0a1427"/><stop offset=".72" stop-color="#0a1427" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#ceffef"/><stop offset=".5" stop-color="#63f2d5"/><stop offset="1" stop-color="#26bbd9"/>
+    </linearGradient>
+    <linearGradient id="metal">
+      <stop stop-color="#294b70"/><stop offset=".5" stop-color="#1b3458"/><stop offset="1" stop-color="#101e39"/>
+    </linearGradient>
+    <pattern id="grid" patternUnits="userSpaceOnUse" width="96" height="48">
+      <path d="M0 0L96 48M0 48L96 0" fill="none" stroke="#8abfe8" stroke-opacity=".12"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="300" rx="23"/></clipPath>
+    <g id="chassis" stroke-linejoin="round">
+      <path d="M-116 0L0 -58L116 0V32L0 90L-116 32Z" fill="url(#metal)" stroke="#5989ad" stroke-width="1.5"/>
+      <path d="M-116 0L0 -58L116 0L0 58Z" fill="#16395a" stroke="#5b9abb" stroke-width="1.5"/>
+      <path d="M0 58V90" stroke="#5482ab" stroke-width="1.5"/>
+      <g transform="matrix(1 .5 0 1 -101 23)" fill="#77fce0">
+        <circle r="3.6"/><circle cx="13" r="3.6"/><circle cx="26" r="3.6" opacity=".45"/>
+        <rect x="54" y="-3.5" width="31" height="7" rx="3.5" fill="#0c203a"/>
+      </g>
+      <path d="M19 59v11m8-15v11m8-15v11m8-15v11m8-15v11m8-15v11m8-15v11m8-15v11m8-15v11m8-15v11m8-15v11" stroke="#507895" stroke-width="3"/>
+    </g>
+    <g id="node"><circle r="10" fill="#49ebd6" opacity=".14"/><circle r="4" fill="#80ffe5"/></g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <ellipse cx="940" cy="141" rx="340" ry="250" fill="url(#light)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <g fill="none" stroke="#5795bc" stroke-width="2" stroke-linejoin="round">
+      <path d="M480 48L672 144H768L912 216M528 312L768 192H816L912 144M1248 0L1056 96H1008M1008 168L1104 216H1152L1248 264M960 192V240L1104 312"/>
+      <path d="M576 0L768 96H816L912 144M672 312L816 240H864L960 192M960 144L1056 192H1152L1248 240M960 192L1104 120H1152L1248 72" stroke="#63efdc"/>
+      <path d="M720 0L960 120M960 96L1200 -24M960 240L816 312M1056 240L1200 312" stroke-dasharray="4 8"/>
+    </g>
+    <use xlink:href="#node" x="768" y="96"/><use xlink:href="#node" x="816" y="240"/>
+    <use xlink:href="#node" x="1104" y="120"/><use xlink:href="#node" x="1152" y="192"/>
+    <rect width="1200" height="300" fill="url(#fade)"/>
+    <g transform="translate(944 85)">
+      <use xlink:href="#chassis" y="96"/>
+      <use xlink:href="#chassis" y="48"/>
+      <use xlink:href="#chassis"/>
+      <path d="M-116 0L0 58L116 0V6L0 64L-116 6Z" fill="#45c2cf"/>
+      <path d="M-116 0L0 -58L116 0L0 58Z" fill="url(#top)" stroke="#adffeb" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M-34 -13L-6 1L-34 15M3 15H34" fill="none" stroke="#09324a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(66 0)">
+      <path d="M0 78L13 52H25L12 78Z" fill="#73ffe1"/>
+      <path d="M22 78L35 52H47L34 78Z" fill="#3ac4cf"/>
+      <path d="M44 78L57 52H69L56 78Z" fill="#286583"/>
+      <g font-family="Arial, Helvetica, sans-serif">
+        <text y="168" fill="#f4f8ff" font-weight="700" font-size="83" letter-spacing="-3">Sarthak Jagota</text>
+        <text y="233" fill="#81efde" font-size="36" letter-spacing=".4">Backend systems &amp; databases</text>
+      </g>
+    </g>
+  </g>
+</svg>
