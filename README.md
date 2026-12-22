@@ -44,10 +44,3 @@ I care about clarity over cleverness. Code that a teammate can read six months l
 ## Open To
 
 Collaboration on open-source projects, research-oriented work, and anything where I'd be the least experienced person in the room. If you're building something and could use an extra pair of hands, my inbox is open.
-
----
-
-<a href="https://github.com/SarthakJagota">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=SarthakJagota&show_icons=true&hide_border=true&include_all_commits=true&hide=issues" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SarthakJagota&layout=compact&hide_border=true&langs_count=6" />
-</a>
