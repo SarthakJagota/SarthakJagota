@@ -1,4 +1,4 @@
-## Sarthak Jagota
+# Sarthak Jagota
 
 **Computer Engineering, B.E. 2028** · Thapar Institute of Engineering and Technology
 
